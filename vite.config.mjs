@@ -14,6 +14,10 @@ export default defineConfig({
       extensions,
     }),
   ],
+  /*
+  optimizeDeps: {
+    exclude: ['sanitize-html'],
+  },*/
   build: {
     rollupOptions: {
       input: {
