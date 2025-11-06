@@ -1,8 +1,8 @@
 import { pageTitle } from 'ember-page-title';
-//import sanitizeHtml from 'sanitize-html';
+import sanitizeHtml from 'sanitize-html';
 
-const greeting = 'hello';
-//const greeting = sanitizeHtml('hello');
+// const greeting = 'hello';
+const greeting = sanitizeHtml('hello');
 
 <template>
   {{pageTitle "Demo App"}}
